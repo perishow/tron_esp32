@@ -1,0 +1,9 @@
+
+
+# Load bootloader symbols
+set confirm off
+    add-symbol-file /home/peri/esp/tron_two_players/build/bootloader/bootloader.elf
+set confirm on
+
+# Load application symbols
+file /home/peri/esp/tron_two_players/build/tron_two_players.elf

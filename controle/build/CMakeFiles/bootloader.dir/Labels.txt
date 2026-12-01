@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/peri/esp/enviador_espnow/build/CMakeFiles/bootloader
+/home/peri/esp/enviador_espnow/build/CMakeFiles/bootloader.rule
+/home/peri/esp/enviador_espnow/build/CMakeFiles/bootloader-complete.rule
+/home/peri/esp/enviador_espnow/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/peri/esp/enviador_espnow/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/peri/esp/enviador_espnow/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/peri/esp/enviador_espnow/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/peri/esp/enviador_espnow/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/peri/esp/enviador_espnow/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/peri/esp/enviador_espnow/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

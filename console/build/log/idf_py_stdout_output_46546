@@ -1,0 +1,243 @@
+Command: /home/peri/.espressif/tools/python/v6.1/venv/bin/python /home/peri/.espressif/v6.1/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/peri/esp/tron_two_players/build/tron_two_players.elf /home/peri/esp/tron_two_players/build/bootloader/bootloader.elf -m '/home/peri/.espressif/tools/python/v6.1/venv/bin/python' '/home/peri/.espressif/v6.1/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 22 2026 21:28:45[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1b4a0h (111776) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=0002b4c8 vaddr=3ffb0000 size=04b50h ( 19280) load[0m
+[0;32mI (134) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=88010h (557072) map[0m
+[0;32mI (332) esp_image: segment 3: paddr=000b8038 vaddr=40080000 size=166cch ( 91852) load[0m
+[0;32mI (370) esp_image: segment 4: paddr=000ce70c vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (382) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (382) boot: Disabling RNG early entropy source...[0m
+[0;32mI (393) cpu_start: Multicore app[0m
+[0;32mI (401) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (401) cpu_start: Pro cpu start user code[0m
+[0;32mI (401) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (403) app_init: Application information:[0m
+[0;32mI (407) app_init: Project name:     tron_two_players[0m
+[0;32mI (412) app_init: App version:      1[0m
+[0;32mI (415) app_init: Compile time:     Nov 22 2026 21:27:49[0m
+[0;32mI (420) app_init: ELF file SHA256:  d9823dd8d...[0m
+[0;32mI (425) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (428) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (432) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (436) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (440) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (446) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (451) heap_init: At 3FFC1788 len 0001E878 (122 KiB): DRAM[0m
+[0;32mI (456) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (462) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (467) heap_init: At 400966CC len 00009934 (38 KiB): IRAM[0m
+[0;33mW (474) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (489) spi_flash: flash io: dio[0m
+[0;33mW (492) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (507) main_task: Started on CPU0[0m
+[0;32mI (507) main_task: Calling app_main()[0m
+[0;32mI (507) SSD1306: New i2c driver is used[0m
+[0;32mI (517) SSD1306: OLED configured successfully[0m
+[0;32mI (637) wifi:wifi driver task: 3ffc939c, prio:23, stack:6656, core=0[0m
+[0;32mI (647) wifi:wifi firmware version: e12a754[0m
+[0;32mI (647) wifi:wifi certification version: v7.0[0m
+[0;32mI (647) wifi:config NVS flash: enabled[0m
+[0;32mI (647) wifi:config nano formatting: disabled[0m
+[0;32mI (657) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (657) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (657) wifi:Init management short buffer num: 32[0m
+[0;32mI (667) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (667) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (677) wifi:Init static rx buffer num: 10[0m
+[0;32mI (677) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (687) wifi_init: rx ba win: 6[0m
+[0;32mI (687) wifi_init: accept mbox: 6[0m
+[0;32mI (687) wifi_init: tcpip mbox: 32[0m
+[0;32mI (687) wifi_init: udp mbox: 6[0m
+[0;32mI (697) wifi_init: tcp mbox: 6[0m
+[0;32mI (697) wifi_init: tcp tx win: 5760[0m
+[0;32mI (697) wifi_init: tcp rx win: 5760[0m
+[0;32mI (707) wifi_init: tcp mss: 1440[0m
+[0;32mI (707) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (707) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (717) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (797) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (817) wifi:mode : sta (8c:94:df:48:78:4c)[0m
+[0;32mI (817) wifi:enable tsf[0m
+[0;32mI (817) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (817) tron: receptor ESP-NOW pronto, esperando mensagens...[0m
+[0;32mI (827) tron: jogo reiniciado: P1=(32,32) P2=(95,32)[0m
+[0;32mI (857) tron: P1=(33,32) DIREITA | P2=(94,32) ESQUERDA[0m
+[0;32mI (1387) tron: P1=(34,32) DIREITA | P2=(93,32) ESQUERDA[0m
+[0;32mI (1917) tron: P1=(35,32) DIREITA | P2=(92,32) ESQUERDA[0m
+[0;32mI (2447) tron: P1=(36,32) DIREITA | P2=(91,32) ESQUERDA[0m
+[0;32mI (2977) tron: P1=(37,32) DIREITA | P2=(90,32) ESQUERDA[0m
+[0;32mI (3507) tron: P1=(38,32) DIREITA | P2=(89,32) ESQUERDA[0m
+[0;32mI (4037) tron: P1=(39,32) DIREITA | P2=(88,32) ESQUERDA[0m
+[0;32mI (4567) tron: P1=(40,32) DIREITA | P2=(87,32) ESQUERDA[0m
+[0;32mI (5067) tron: P1 -> CIMA[0m
+[0;32mI (5097) tron: P1=(41,32) CIMA | P2=(86,32) ESQUERDA[0m
+[0;32mI (5627) tron: P1=(41,31) CIMA | P2=(85,32) ESQUERDA[0m
+[0;32mI (6057) tron: P1 -> CIMA[0m
+[0;32mI (6157) tron: P1=(41,30) CIMA | P2=(84,32) ESQUERDA[0m
+[0;32mI (6687) tron: P1=(41,29) CIMA | P2=(83,32) ESQUERDA[0m
+[0;32mI (7057) tron: P1 -> CIMA[0m
+[0;32mI (7217) tron: P1=(41,28) CIMA | P2=(82,32) ESQUERDA[0m
+[0;32mI (7747) tron: P1=(41,27) CIMA | P2=(81,32) ESQUERDA[0m
+[0;32mI (8057) tron: P1 -> CIMA[0m
+[0;32mI (8277) tron: P1=(41,26) CIMA | P2=(80,32) ESQUERDA[0m
+[0;32mI (8807) tron: P1=(41,25) CIMA | P2=(79,32) ESQUERDA[0m
+[0;32mI (9057) tron: P1 -> CIMA[0m
+[0;32mI (9337) tron: P1=(41,24) CIMA | P2=(78,32) ESQUERDA[0m
+[0;32mI (9867) tron: P1=(41,23) CIMA | P2=(77,32) ESQUERDA[0m
+[0;32mI (10397) tron: P1=(41,22) CIMA | P2=(76,32) ESQUERDA[0m
+[0;32mI (10927) tron: P1=(41,21) CIMA | P2=(75,32) ESQUERDA[0m
+[0;32mI (11457) tron: P1=(41,20) CIMA | P2=(74,32) ESQUERDA[0m
+[0;32mI (11987) tron: P1=(41,19) CIMA | P2=(73,32) ESQUERDA[0m
+[0;32mI (12517) tron: P1=(41,18) CIMA | P2=(72,32) ESQUERDA[0m
+[0;32mI (13047) tron: P1=(41,17) CIMA | P2=(71,32) ESQUERDA[0m
+[0;32mI (13577) tron: P1=(41,16) CIMA | P2=(70,32) ESQUERDA[0m
+[0;32mI (14107) tron: P1=(41,15) CIMA | P2=(69,32) ESQUERDA[0m
+[0;32mI (14637) tron: P1=(41,14) CIMA | P2=(68,32) ESQUERDA[0m
+[0;32mI (15167) tron: P1=(41,13) CIMA | P2=(67,32) ESQUERDA[0m
+[0;32mI (15697) tron: P1=(41,12) CIMA | P2=(66,32) ESQUERDA[0m
+[0;32mI (16227) tron: P1=(41,11) CIMA | P2=(65,32) ESQUERDA[0m
+[0;32mI (16757) tron: P1=(41,10) CIMA | P2=(64,32) ESQUERDA[0m
+[0;32mI (17287) tron: P1=(41,9) CIMA | P2=(63,32) ESQUERDA[0m
+[0;32mI (17817) tron: P1=(41,8) CIMA | P2=(62,32) ESQUERDA[0m
+[0;32mI (18347) tron: P1=(41,7) CIMA | P2=(61,32) ESQUERDA[0m
+[0;32mI (18877) tron: P1=(41,6) CIMA | P2=(60,32) ESQUERDA[0m
+[0;32mI (19407) tron: P1=(41,5) CIMA | P2=(59,32) ESQUERDA[0m
+[0;32mI (19937) tron: P1=(41,4) CIMA | P2=(58,32) ESQUERDA[0m
+[0;32mI (20467) tron: P1=(41,3) CIMA | P2=(57,32) ESQUERDA[0m
+[0;32mI (20997) tron: P1=(41,2) CIMA | P2=(56,32) ESQUERDA[0m
+[0;32mI (21527) tron: P1=(41,1) CIMA | P2=(55,32) ESQUERDA[0m
+[0;32mI (22057) tron: P1=(41,0) CIMA | P2=(54,32) ESQUERDA[0m
+[0;32mI (22557) tron: colisão! P1=(41,-1) P2=(53,32)[0m
+[0;32mI (22557) tron: jogo reiniciado: P1=(32,32) P2=(95,32)[0m
+[0;32mI (22587) tron: P1=(32,32) DIREITA | P2=(95,32) ESQUERDA[0m
+[0;32mI (23117) tron: P1=(33,32) DIREITA | P2=(94,32) ESQUERDA[0m
+[0;32mI (23647) tron: P1=(34,32) DIREITA | P2=(93,32) ESQUERDA[0m
+[0;32mI (24177) tron: P1=(35,32) DIREITA | P2=(92,32) ESQUERDA[0m
+[0;32mI (24707) tron: P1=(36,32) DIREITA | P2=(91,32) ESQUERDA[0m
+[0;32mI (25237) tron: P1=(37,32) DIREITA | P2=(90,32) ESQUERDA[0m
+[0;32mI (25767) tron: P1=(38,32) DIREITA | P2=(89,32) ESQUERDA[0m
+[0;32mI (26297) tron: P1=(39,32) DIREITA | P2=(88,32) ESQUERDA[0m
+[0;32mI (26827) tron: P1=(40,32) DIREITA | P2=(87,32) ESQUERDA[0m
+[0;32mI (27357) tron: P1=(41,32) DIREITA | P2=(86,32) ESQUERDA[0m
+[0;32mI (27887) tron: P1=(42,32) DIREITA | P2=(85,32) ESQUERDA[0m
+[0;32mI (28417) tron: P1=(43,32) DIREITA | P2=(84,32) ESQUERDA[0m
+[0;32mI (28947) tron: P1=(44,32) DIREITA | P2=(83,32) ESQUERDA[0m
+[0;32mI (29477) tron: P1=(45,32) DIREITA | P2=(82,32) ESQUERDA[0m
+[0;32mI (30007) tron: P1=(46,32) DIREITA | P2=(81,32) ESQUERDA[0m
+[0;32mI (30537) tron: P1=(47,32) DIREITA | P2=(80,32) ESQUERDA[0m
+[0;32mI (31067) tron: P1=(48,32) DIREITA | P2=(79,32) ESQUERDA[0m
+[0;32mI (31597) tron: P1=(49,32) DIREITA | P2=(78,32) ESQUERDA[0m
+[0;32mI (32127) tron: P1=(50,32) DIREITA | P2=(77,32) ESQUERDA[0m
+[0;32mI (32657) tron: P1=(51,32) DIREITA | P2=(76,32) ESQUERDA[0m
+[0;32mI (33187) tron: P1=(52,32) DIREITA | P2=(75,32) ESQUERDA[0m
+[0;32mI (33717) tron: P1=(53,32) DIREITA | P2=(74,32) ESQUERDA[0m
+[0;32mI (34247) tron: P1=(54,32) DIREITA | P2=(73,32) ESQUERDA[0m
+[0;32mI (34777) tron: P1=(55,32) DIREITA | P2=(72,32) ESQUERDA[0m
+[0;32mI (35027) tron: P1 -> CIMA[0m
+[0;32mI (35307) tron: P1=(55,31) CIMA | P2=(71,32) ESQUERDA[0m
+[0;32mI (35837) tron: P1=(55,30) CIMA | P2=(70,32) ESQUERDA[0m
+[0;32mI (36027) tron: P1 -> CIMA[0m
+[0;32mI (36367) tron: P1=(55,29) CIMA | P2=(69,32) ESQUERDA[0m
+[0;32mI (36897) tron: P1=(55,28) CIMA | P2=(68,32) ESQUERDA[0m
+[0;32mI (37017) tron: P1 -> CIMA[0m
+[0;32mI (37427) tron: P1=(55,27) CIMA | P2=(67,32) ESQUERDA[0m
+[0;32mI (37957) tron: P1=(55,26) CIMA | P2=(66,32) ESQUERDA[0m
+[0;32mI (38487) tron: P1=(55,25) CIMA | P2=(65,32) ESQUERDA[0m
+[0;32mI (39017) tron: P1=(55,24) CIMA | P2=(64,32) ESQUERDA[0m
+[0;32mI (39547) tron: P1=(55,23) CIMA | P2=(63,32) ESQUERDA[0m
+[0;32mI (40077) tron: P1=(55,22) CIMA | P2=(62,32) ESQUERDA[0m
+[0;32mI (40607) tron: P1=(55,21) CIMA | P2=(61,32) ESQUERDA[0m
+[0;32mI (41137) tron: P1=(55,20) CIMA | P2=(60,32) ESQUERDA[0m
+[0;32mI (41667) tron: P1=(55,19) CIMA | P2=(59,32) ESQUERDA[0m
+[0;32mI (42197) tron: P1=(55,18) CIMA | P2=(58,32) ESQUERDA[0m
+[0;32mI (42727) tron: P1=(55,17) CIMA | P2=(57,32) ESQUERDA[0m
+[0;32mI (43257) tron: P1=(55,16) CIMA | P2=(56,32) ESQUERDA[0m
+[0;32mI (43757) tron: colisão! P1=(55,15) P2=(55,32)[0m
+[0;32mI (43757) tron: jogo reiniciado: P1=(32,32) P2=(95,32)[0m
+[0;32mI (43787) tron: P1=(32,32) DIREITA | P2=(95,32) ESQUERDA[0m
+[0;32mI (44317) tron: P1=(33,32) DIREITA | P2=(94,32) ESQUERDA[0m
+[0;32mI (44847) tron: P1=(34,32) DIREITA | P2=(93,32) ESQUERDA[0m
+[0;32mI (45377) tron: P1=(35,32) DIREITA | P2=(92,32) ESQUERDA[0m
+[0;32mI (45907) tron: P1=(36,32) DIREITA | P2=(91,32) ESQUERDA[0m
+[0;32mI (46437) tron: P1=(37,32) DIREITA | P2=(90,32) ESQUERDA[0m
+[0;32mI (46967) tron: P1=(38,32) DIREITA | P2=(89,32) ESQUERDA[0m
+[0;32mI (47497) tron: P1=(39,32) DIREITA | P2=(88,32) ESQUERDA[0m
+[0;32mI (48027) tron: P1=(40,32) DIREITA | P2=(87,32) ESQUERDA[0m
+[0;32mI (48557) tron: P1=(41,32) DIREITA | P2=(86,32) ESQUERDA[0m
+[0;32mI (49087) tron: P1=(42,32) DIREITA | P2=(85,32) ESQUERDA[0m
+[0;32mI (49617) tron: P1=(43,32) DIREITA | P2=(84,32) ESQUERDA[0m
+[0;32mI (50147) tron: P1=(44,32) DIREITA | P2=(83,32) ESQUERDA[0m
+[0;32mI (50677) tron: P1=(45,32) DIREITA | P2=(82,32) ESQUERDA[0m
+[0;32mI (51207) tron: P1=(46,32) DIREITA | P2=(81,32) ESQUERDA[0m
+[0;32mI (51737) tron: P1=(47,32) DIREITA | P2=(80,32) ESQUERDA[0m
+[0;32mI (52267) tron: P1=(48,32) DIREITA | P2=(79,32) ESQUERDA[0m
+[0;32mI (52797) tron: P1=(49,32) DIREITA | P2=(78,32) ESQUERDA[0m
+[0;32mI (53327) tron: P1=(50,32) DIREITA | P2=(77,32) ESQUERDA[0m
+[0;32mI (53857) tron: P1=(51,32) DIREITA | P2=(76,32) ESQUERDA[0m
+[0;32mI (54387) tron: P1=(52,32) DIREITA | P2=(75,32) ESQUERDA[0m
+[0;32mI (54917) tron: P1=(53,32) DIREITA | P2=(74,32) ESQUERDA[0m
+[0;32mI (55447) tron: P1=(54,32) DIREITA | P2=(73,32) ESQUERDA[0m
+[0;32mI (55977) tron: P1=(55,32) DIREITA | P2=(72,32) ESQUERDA[0m
+[0;32mI (56507) tron: P1=(56,32) DIREITA | P2=(71,32) ESQUERDA[0m
+[0;32mI (57037) tron: P1=(57,32) DIREITA | P2=(70,32) ESQUERDA[0m
+[0;32mI (57567) tron: P1=(58,32) DIREITA | P2=(69,32) ESQUERDA[0m
+[0;32mI (58097) tron: P1=(59,32) DIREITA | P2=(68,32) ESQUERDA[0m
+[0;32mI (58627) tron: P1=(60,32) DIREITA | P2=(67,32) ESQUERDA[0m
+[0;32mI (59157) tron: P1=(61,32) DIREITA | P2=(66,32) ESQUERDA[0m
+[0;32mI (59687) tron: P1=(62,32) DIREITA | P2=(65,32) ESQUERDA[0m
+[0;32mI (60217) tron: P1=(63,32) DIREITA | P2=(64,32) ESQUERDA[0m
+[0;32mI (60717) tron: colisão! P1=(64,32) P2=(63,32)[0m
+[0;32mI (60717) tron: jogo reiniciado: P1=(32,32) P2=(95,32)[0m
+[0;32mI (60747) tron: P1=(32,32) DIREITA | P2=(95,32) ESQUERDA[0m
+[0;32mI (61277) tron: P1=(33,32) DIREITA | P2=(94,32) ESQUERDA[0m
+[0;32mI (61807) tron: P1=(34,32) DIREITA | P2=(93,32) ESQUERDA[0m
+[0;32mI (62337) tron: P1=(35,32) DIREITA | P2=(92,32) ESQUERDA[0m
+[0;32mI (62867) tron: P1=(36,32) DIREITA | P2=(91,32) ESQUERDA[0m
+[0;32mI (63397) tron: P1=(37,32) DIREITA | P2=(90,32) ESQUERDA[0m
+[0;32mI (63927) tron: P1=(38,32) DIREITA | P2=(89,32) ESQUERDA[0m
+[0;32mI (64457) tron: P1=(39,32) DIREITA | P2=(88,32) ESQUERDA[0m
+[0;32mI (64987) tron: P1=(40,32) DIREITA | P2=(87,32) ESQUERDA[0m
+[0;32mI (65517) tron: P1=(41,32) DIREITA | P2=(86,32) ESQUERDA[0m
+[0;32mI (66047) tron: P1=(42,32) DIREITA | P2=(85,32) ESQUERDA[0m
+[0;32mI (66577) tron: P1=(43,32) DIREITA | P2=(84,32) ESQUERDA[0m
+[0;32mI (67107) tron: P1=(44,32) DIREITA | P2=(83,32) ESQUERDA[0m
+[0;32mI (67637) tron: P1=(45,32) DIREITA | P2=(82,32) ESQUERDA[0m
+[0;32mI (68167) tron: P1=(46,32) DIREITA | P2=(81,32) ESQUERDA[0m
+[0;32mI (68697) tron: P1=(47,32) DIREITA | P2=(80,32) ESQUERDA[0m
+[0;32mI (69227) tron: P1=(48,32) DIREITA | P2=(79,32) ESQUERDA[0m
+[0;32mI (69757) tron: P1=(49,32) DIREITA | P2=(78,32) ESQUERDA[0m
+[0;32mI (70287) tron: P1=(50,32) DIREITA | P2=(77,32) ESQUERDA[0m
+[0;32mI (70817) tron: P1=(51,32) DIREITA | P2=(76,32) ESQUERDA[0m
+[0;32mI (71347) tron: P1=(52,32) DIREITA | P2=(75,32) ESQUERDA[0m
+[0;32mI (71877) tron: P1=(53,32) DIREITA | P2=(74,32) ESQUERDA[0m
+[0;32mI (72407) tron: P1=(54,32) DIREITA | P2=(73,32) ESQUERDA[0m
+[0;32mI (72937) tron: P1=(55,32) DIREITA | P2=(72,32) ESQUERDA[0m
+[0;32mI (73467) tron: P1=(56,32) DIREITA | P2=(71,32) ESQUERDA[0m
+[0;32mI (73997) tron: P1=(57,32) DIREITA | P2=(70,32) ESQUERDA[0m
+[0;32mI (74527) tron: P1=(58,32) DIREITA | P2=(69,32) ESQUERDA[0m
+[0;32mI (75057) tron: P1=(59,32) DIREITA | P2=(68,32) ESQUERDA[0m

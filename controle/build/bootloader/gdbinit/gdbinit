@@ -1,0 +1,2 @@
+source /home/peri/esp/enviador_espnow/build/bootloader/gdbinit/symbols
+source /home/peri/esp/enviador_espnow/build/bootloader/gdbinit/connect

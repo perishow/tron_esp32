@@ -1,0 +1,98 @@
+Command: /home/peri/.espressif/tools/python/v6.1/venv/bin/python /home/peri/.espressif/v6.1/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/peri/esp/enviador_espnow/build/enviador_espnow.elf /home/peri/esp/enviador_espnow/build/bootloader/bootloader.elf -m '/home/peri/.espressif/tools/python/v6.1/venv/bin/python' '/home/peri/.espressif/v6.1/esp-idf/tools/idf.py'
+�ՁstESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xde4
+load:0x403cb700,len:0x2f58
+entry 0x403c8904
+[0;32mI (24) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Nov 30 2026 23:08:05[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.4[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c090020 size=1a470h (107632) map[0m
+[0;32mI (106) esp_image: segment 1: paddr=0002a498 vaddr=3fc97c00 size=05184h ( 20868) load[0m
+[0;32mI (111) esp_image: segment 2: paddr=0002f624 vaddr=40374000 size=009f4h (  2548) load[0m
+[0;32mI (112) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=855a4h (546212) map[0m
+[0;32mI (217) esp_image: segment 4: paddr=000b55cc vaddr=403749f4 size=1311ch ( 78108) load[0m
+[0;32mI (235) esp_image: segment 5: paddr=000c86f0 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (244) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (244) boot: Disabling RNG early entropy source...[0m
+[0;32mI (254) cpu_start: Multicore app[0m
+[0;32mI (262) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (263) cpu_start: Pro cpu start user code[0m
+[0;32mI (263) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (265) app_init: Application information:[0m
+[0;32mI (269) app_init: Project name:     enviador_espnow[0m
+[0;32mI (273) app_init: App version:      1[0m
+[0;32mI (277) app_init: Compile time:     Nov 30 2026 23:07:55[0m
+[0;32mI (282) app_init: ELF file SHA256:  b39d31790...[0m
+[0;32mI (286) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (290) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (293) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (297) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (301) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (308) heap_init: At 3FCA0F90 len 00048780 (289 KiB): RAM[0m
+[0;32mI (313) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (318) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (323) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (329) spi_flash: detected chip: mxic[0m
+[0;32mI (332) spi_flash: flash io: dio[0m
+[0;33mW (335) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (348) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (353) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (360) main_task: Started on CPU0[0m
+[0;32mI (380) main_task: Calling app_main()[0m
+[0;32mI (390) pp: pp rom version: e7ae62f[0m
+[0;32mI (390) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (410) wifi:wifi driver task: 3fcee5c8, prio:23, stack:6656, core=0[0m
+[0;32mI (410) wifi:wifi firmware version: e12a754[0m
+[0;32mI (410) wifi:wifi certification version: v7.0[0m
+[0;32mI (410) wifi:config NVS flash: enabled[0m
+[0;32mI (410) wifi:config nano formatting: disabled[0m
+[0;32mI (420) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (420) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (420) wifi:Init management short buffer num: 32[0m
+[0;32mI (430) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (430) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (440) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (440) wifi:Init static rx buffer num: 10[0m
+[0;32mI (450) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (450) wifi_init: rx ba win: 6[0m
+[0;32mI (450) wifi_init: accept mbox: 6[0m
+[0;32mI (450) wifi_init: tcpip mbox: 32[0m
+[0;32mI (460) wifi_init: udp mbox: 6[0m
+[0;32mI (460) wifi_init: tcp mbox: 6[0m
+[0;32mI (460) wifi_init: tcp tx win: 5760[0m
+[0;32mI (470) wifi_init: tcp rx win: 5760[0m
+[0;32mI (470) wifi_init: tcp mss: 1440[0m
+[0;32mI (470) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (480) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (480) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[0;33mW (490) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (530) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (540) wifi:mode : sta (b8:1f:3f:ba:f0:34)[0m
+[0;32mI (550) wifi:enable tsf[0m
+[0;32mI (550) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (550) main_task: Returned from app_main()[0m
+[0;32mI (4040) espnow: botao apertado: esquerda (9 bytes)[0m
+[0;32mI (4070) espnow: envio: falhou[0m
+[0;32mI (6150) espnow: botao apertado: cima (5 bytes)[0m
+[0;32mI (6180) espnow: envio: falhou[0m
+[0;32mI (6830) espnow: botao apertado: direita (8 bytes)[0m
+[0;32mI (6860) espnow: envio: falhou[0m
+[0;32mI (8180) espnow: botao apertado: baixo (6 bytes)[0m
+[0;32mI (8210) espnow: envio: falhou[0m

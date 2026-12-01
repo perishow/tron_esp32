@@ -1,0 +1,2 @@
+source /home/peri/esp/tron_two_players/build/gdbinit/symbols
+source /home/peri/esp/tron_two_players/build/gdbinit/connect
